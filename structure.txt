@@ -1,0 +1,47 @@
+dragohub/
+├── main.py
+├── requirements.txt
+├── install.sh
+├── install.bat
+├── build.py
+├── __init__.py
+├── ui/
+│   ├── __init__.py
+│   ├── main_window.py
+│   ├── components/
+│   │   ├── __init__.py
+│   │   ├── chat_message.py
+│   │   ├── sidebar.py
+│   │   ├── mcp_manager.py
+│   │   ├── plugin_dialog.py
+│   │   ├── plugin_store.py
+│   │   ├── profile_dialog.py
+│   │   ├── setting_dialog.py
+│   │   └── input_area.py
+│   └── styles/
+│       └── dark_theme.qss
+├── core/
+│   ├── __init__.py
+│   ├── command_executor.py
+│   ├── database.py
+│   ├── file_processor.py
+│   ├── message_editor.py
+│   ├── plugin_manager.py
+│   ├── profile_manager.py
+│   ├── voice_manager.py
+│   ├── web_search.py
+│   └── ollama_client.py
+├── plugins/
+│   ├── mcp_client.py
+│   ├── mcp_installer.py
+│   ├── tool/
+│   │   ├── __init__.py
+│   │   ├── calculator.py
+│   │   └── chat_search.py
+└── utils/
+    ├── __init__.py
+    ├── config_manager.py
+    ├── logger.py
+    ├── system_init.py
+    ├── web_browser.py
+    └── markdown_renderer.py

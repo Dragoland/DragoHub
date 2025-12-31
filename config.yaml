@@ -1,0 +1,30 @@
+# Configuración de DragoHub
+app:
+  name: "DragoHub"
+  version: "0.1.0"
+  theme: "dark"
+  language: "es"
+
+ollama:
+  base_url: "http://localhost:11434"
+  default_model: "llama3.2:3b"
+  timeout: 30
+  max_tokens: 2048
+
+ui:
+  default_width: 1200
+  default_height: 800
+  font_family: "Segoe UI"
+  font_size: 10
+  enable_animations: true
+
+database:
+  path: "dragohub.db"
+  backup_enabled: true
+  backup_interval_hours: 24
+
+features:
+  enable_voice: false
+  enable_vision: false
+  enable_training: false
+  enable_plugins: false
